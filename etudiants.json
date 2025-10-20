@@ -1,0 +1,38 @@
+[
+  {
+    "nom": "Dupuis",
+    "prenom": "Alice",
+    "age": 22,
+    "notes": [
+      15,
+      18,
+      16,
+      19
+    ],
+    "filiere": "Informatique"
+  },
+  {
+    "nom": "Bernard",
+    "prenom": "Bob",
+    "age": 23,
+    "notes": [
+      14,
+      16,
+      15,
+      17
+    ],
+    "filiere": "Mathématiques"
+  },
+  {
+    "nom": "Claire",
+    "prenom": "Charlie",
+    "age": 21,
+    "notes": [
+      17,
+      19,
+      18,
+      20
+    ],
+    "filiere": "Physique"
+  }
+]

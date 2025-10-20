@@ -1,0 +1,358 @@
+{
+    "TechCorp": [
+        {
+            "name": "Helen",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 44,
+            "chours": 37
+        },
+        {
+            "name": "Quincy",
+            "job": "Testeur",
+            "hrate": 28,
+            "whrate": 48,
+            "chours": 40
+        },
+        {
+            "name": "Fred",
+            "job": "Manager",
+            "hrate": 55,
+            "whrate": 33,
+            "chours": 40
+        },
+        {
+            "name": "Steve",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 32,
+            "chours": 40
+        },
+        {
+            "name": "Linda",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 34,
+            "chours": 35
+        },
+        {
+            "name": "Bob",
+            "job": "Analyste",
+            "hrate": 40,
+            "whrate": 35,
+            "chours": 40
+        },
+        {
+            "name": "Steve",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 50,
+            "chours": 37
+        },
+        {
+            "name": "Karen",
+            "job": "Développeur",
+            "hrate": 35,
+            "whrate": 33,
+            "chours": 40
+        },
+        {
+            "name": "Paul",
+            "job": "Designer",
+            "hrate": 30,
+            "whrate": 30,
+            "chours": 35
+        },
+        {
+            "name": "Bob",
+            "job": "Développeur",
+            "hrate": 35,
+            "whrate": 48,
+            "chours": 35
+        },
+        {
+            "name": "Bob",
+            "job": "Manager",
+            "hrate": 55,
+            "whrate": 45,
+            "chours": 35
+        },
+        {
+            "name": "Mike",
+            "job": "Testeur",
+            "hrate": 28,
+            "whrate": 33,
+            "chours": 40
+        },
+        {
+            "name": "Mike",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 43,
+            "chours": 40
+        },
+        {
+            "name": "Charlie",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 32,
+            "chours": 37
+        },
+        {
+            "name": "Helen",
+            "job": "Testeur",
+            "hrate": 28,
+            "whrate": 48,
+            "chours": 35
+        }
+    ],
+    "DesignWorks": [
+        {
+            "name": "Jack",
+            "job": "Analyste",
+            "hrate": 40,
+            "whrate": 38,
+            "chours": 40
+        },
+        {
+            "name": "Emma",
+            "job": "Designer",
+            "hrate": 30,
+            "whrate": 34,
+            "chours": 40
+        },
+        {
+            "name": "Ian",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 37,
+            "chours": 35
+        },
+        {
+            "name": "Tina",
+            "job": "Testeur",
+            "hrate": 28,
+            "whrate": 48,
+            "chours": 35
+        },
+        {
+            "name": "Oliver",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 49,
+            "chours": 40
+        },
+        {
+            "name": "Jack",
+            "job": "Designer",
+            "hrate": 30,
+            "whrate": 33,
+            "chours": 35
+        },
+        {
+            "name": "Oliver",
+            "job": "Manager",
+            "hrate": 55,
+            "whrate": 45,
+            "chours": 40
+        },
+        {
+            "name": "Rachel",
+            "job": "Testeur",
+            "hrate": 28,
+            "whrate": 37,
+            "chours": 35
+        },
+        {
+            "name": "Ian",
+            "job": "Testeur",
+            "hrate": 28,
+            "whrate": 43,
+            "chours": 37
+        },
+        {
+            "name": "Jack",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 37,
+            "chours": 35
+        },
+        {
+            "name": "Rachel",
+            "job": "Analyste",
+            "hrate": 40,
+            "whrate": 32,
+            "chours": 35
+        },
+        {
+            "name": "Helen",
+            "job": "Développeur",
+            "hrate": 35,
+            "whrate": 37,
+            "chours": 35
+        },
+        {
+            "name": "George",
+            "job": "Développeur",
+            "hrate": 35,
+            "whrate": 30,
+            "chours": 40
+        },
+        {
+            "name": "Rachel",
+            "job": "Testeur",
+            "hrate": 28,
+            "whrate": 48,
+            "chours": 35
+        },
+        {
+            "name": "Emma",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 44,
+            "chours": 37
+        },
+        {
+            "name": "Mike",
+            "job": "Manager",
+            "hrate": 55,
+            "whrate": 32,
+            "chours": 40
+        },
+        {
+            "name": "Ian",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 39,
+            "chours": 35
+        },
+        {
+            "name": "Bob",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 45,
+            "chours": 35
+        }
+    ],
+    "ProjectLead": [
+        {
+            "name": "Fred",
+            "job": "Testeur",
+            "hrate": 28,
+            "whrate": 49,
+            "chours": 40
+        },
+        {
+            "name": "Mike",
+            "job": "Développeur",
+            "hrate": 35,
+            "whrate": 32,
+            "chours": 37
+        },
+        {
+            "name": "Oliver",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 38,
+            "chours": 35
+        },
+        {
+            "name": "Tina",
+            "job": "Manager",
+            "hrate": 55,
+            "whrate": 37,
+            "chours": 37
+        },
+        {
+            "name": "Linda",
+            "job": "Testeur",
+            "hrate": 28,
+            "whrate": 39,
+            "chours": 37
+        },
+        {
+            "name": "Rachel",
+            "job": "Designer",
+            "hrate": 30,
+            "whrate": 48,
+            "chours": 35
+        },
+        {
+            "name": "Bob",
+            "job": "Manager",
+            "hrate": 55,
+            "whrate": 46,
+            "chours": 35
+        },
+        {
+            "name": "Steve",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 44,
+            "chours": 37
+        },
+        {
+            "name": "Jack",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 31,
+            "chours": 37
+        },
+        {
+            "name": "Jack",
+            "job": "Designer",
+            "hrate": 30,
+            "whrate": 46,
+            "chours": 35
+        },
+        {
+            "name": "Charlie",
+            "job": "Manager",
+            "hrate": 55,
+            "whrate": 43,
+            "chours": 37
+        },
+        {
+            "name": "Oliver",
+            "job": "Développeur",
+            "hrate": 35,
+            "whrate": 35,
+            "chours": 37
+        },
+        {
+            "name": "Nina",
+            "job": "Analyste",
+            "hrate": 40,
+            "whrate": 45,
+            "chours": 40
+        },
+        {
+            "name": "Steve",
+            "job": "Designer",
+            "hrate": 30,
+            "whrate": 42,
+            "chours": 37
+        },
+        {
+            "name": "Linda",
+            "job": "Développeur",
+            "hrate": 35,
+            "whrate": 36,
+            "chours": 35
+        },
+        {
+            "name": "Jack",
+            "job": "Testeur",
+            "hrate": 28,
+            "whrate": 46,
+            "chours": 35
+        },
+        {
+            "name": "Charlie",
+            "job": "Chef de projet",
+            "hrate": 50,
+            "whrate": 40,
+            "chours": 35
+        }
+    ]
+}
